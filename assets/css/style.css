@@ -517,3 +517,31 @@ body{font-size:18px}
 .tpl strong { color: #222; font-weight: 600; display: block; margin-bottom: 4px; }
 .tpl .zh { color: #777; display: block; }
 .ph-hint { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 16px; font: 500 13px/1.5 var(--sans); color: #666; background: rgba(239,239,239,.82); }
+
+/* Deliver Module · Gallery Walk (digital accessibility) */
+.dv-crops{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:1.2em 0 2em}
+.dv-crops figure{margin:0}
+.dv-crops img{display:block;width:100%;height:auto;border:1px solid rgba(0,0,0,.12)}
+.dv-long{margin:1.2em 0 2.4em}
+.dv-frame{max-height:620px;overflow-y:auto;border:1px solid rgba(0,0,0,.15);background:#fff}
+.dv-frame img{display:block;width:100%;height:auto}
+.dv-long figcaption{font-size:.85em;margin-top:.5em;opacity:.75}
+.dv-frame{max-height:760px}
+.blk-longshot .ls-head{max-width:720px;margin-bottom:1em}
+details.pnl{border-top:1px solid rgba(0,0,0,.14)}
+details.pnl + details.pnl{border-top:1px solid rgba(0,0,0,.14)}
+details.pnl:last-of-type{border-bottom:1px solid rgba(0,0,0,.14)}
+.pnl-sum{list-style:none;cursor:pointer;display:block;padding:1.35rem 0}
+.pnl-sum::-webkit-details-marker{display:none}
+.pnl-row{display:flex;align-items:baseline;gap:1.4rem}
+.pnl-num{font-size:.75rem;letter-spacing:.14em;opacity:.6;min-width:2ch}
+.pnl-text{flex:1;display:flex;flex-direction:column;gap:.3rem}
+.pnl-title{font-family:"Instrument Serif",serif;font-size:clamp(1.6rem,2.6vw,2.2rem);line-height:1.1}
+.pnl-desc{font-size:.95rem;opacity:.65;max-width:60ch}
+.pnl-ind{position:relative;width:14px;height:14px;flex:none;align-self:center}
+.pnl-ind::before,.pnl-ind::after{content:"";position:absolute;left:0;top:6px;width:14px;height:1.5px;background:currentColor;transition:transform .3s}
+.pnl-ind::after{transform:rotate(90deg)}
+details.pnl[open] .pnl-ind::after{transform:rotate(0)}
+.pnl-sum:hover .pnl-title{text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:1px}
+.pnl-sum:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+details.pnl[open] > .pnl-body{padding-bottom:2rem}

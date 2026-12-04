@@ -118,5 +118,28 @@
     <div class="strip" data-strip>{% include art/strip.svg %}</div>
   </div>
 
+{%- when "panel_open" -%}
+  <details class="pnl" id="{{ b.id }}">
+    <summary class="pnl-sum"><span class="wrap pnl-row"><span class="pnl-num">{{ b.num }}</span><span class="pnl-text"><span class="pnl-title">{{ b.title }}</span>{% if b.desc %}<span class="pnl-desc">{{ b.desc }}</span>{% endif %}</span><span class="pnl-ind" aria-hidden="true"></span></span></summary>
+    <div class="pnl-body">
+
+{%- when "panel_close" -%}
+    </div>
+  </details>
+  {%- if forloop.last %}
+  <script>(function(){function o(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var e=document.getElementById(h);if(!e)return;var d=e.closest('details.pnl');if(d){d.open=true;d.querySelectorAll('[data-reveal],[data-split]').forEach(function(x){x.classList.add('in')});e.scrollIntoView();}}window.addEventListener('hashchange',o);o();document.querySelectorAll('details.pnl').forEach(function(d){d.addEventListener('toggle',function(){if(d.open){d.querySelectorAll('[data-reveal],[data-split]').forEach(function(x){x.classList.add('in')});}});});})();</script>
+  {%- endif %}
+
+{%- when "longshot" -%}
+  <section class="blk blk-longshot" id="{{ bid }}">
+    <div class="wrap">
+      <div class="ls-head">{% include blk-head.html kicker=b.kicker title=b.title %}
+        {%- if b.body and b.body != "" %}<div class="prose" data-reveal>{{ b.body | markdownify }}</div>{% endif %}</div>
+      <figure class="dv-long"><div class="dv-frame"><img src="{{ b.image | relative_url }}" alt="{{ b.image_alt }}" loading="lazy"></div>
+        <figcaption><a href="{{ b.image | relative_url }}">Open full-size capture ↗</a></figcaption></figure>
+      {%- if b.crops %}<div class="dv-crops">{% for c in b.crops %}<figure><a href="{{ c.image | relative_url }}"><img src="{{ c.image | relative_url }}" alt="{{ c.alt }}" loading="lazy"></a></figure>{% endfor %}</div>{% endif %}
+    </div>
+  </section>
+
 {%- endcase -%}
 {%- endfor -%}
