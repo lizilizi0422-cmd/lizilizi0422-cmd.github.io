@@ -118,16 +118,62 @@
     <div class="strip" data-strip>{% include art/strip.svg %}</div>
   </div>
 
+{%- when "panel_tabs" -%}
+  <nav class="da-panes" aria-label="Project sections">
+    <div class="wrap da-panes-row">
+      {%- for t in b.panels %}
+      <button type="button" class="da-pane" id="tab-{{ t.id }}" aria-expanded="false" aria-controls="{{ t.id }}" data-panel="{{ t.id }}">
+        <span class="da-pane-num">{{ t.num }}</span>
+        <span class="da-pane-title">{{ t.title }}</span>
+        {%- if t.desc %}<span class="da-pane-desc">{{ t.desc }}</span>{% endif %}
+        <span class="da-pane-act"><span class="da-open">+ View</span><span class="da-close">− Close</span></span>
+      </button>
+      {%- endfor %}
+    </div>
+  </nav>
+
 {%- when "panel_open" -%}
-  <details class="pnl" id="{{ b.id }}">
-    <summary class="pnl-sum"><span class="wrap pnl-row"><span class="pnl-num">{{ b.num }}</span><span class="pnl-text"><span class="pnl-title">{{ b.title }}</span>{% if b.desc %}<span class="pnl-desc">{{ b.desc }}</span>{% endif %}</span><span class="pnl-ind" aria-hidden="true"></span></span></summary>
-    <div class="pnl-body">
+  <div class="da-panel" id="{{ b.id }}" hidden role="region" aria-labelledby="tab-{{ b.id }}">
 
 {%- when "panel_close" -%}
-    </div>
-  </details>
+  </div>
   {%- if forloop.last %}
-  <script>(function(){function o(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var e=document.getElementById(h);if(!e)return;var d=e.closest('details.pnl');if(d){d.open=true;d.querySelectorAll('[data-reveal],[data-split]').forEach(function(x){x.classList.add('in')});e.scrollIntoView();}}window.addEventListener('hashchange',o);o();document.querySelectorAll('details.pnl').forEach(function(d){d.addEventListener('toggle',function(){if(d.open){d.querySelectorAll('[data-reveal],[data-split]').forEach(function(x){x.classList.add('in')});}});});})();</script>
+  <script>
+  (function(){
+    var tabs=document.querySelectorAll('.da-pane');
+    var panels={};
+    tabs.forEach(function(btn){ var id=btn.getAttribute('data-panel'); panels[id]=document.getElementById(id); });
+    function reveal(el){ if(!el)return; el.querySelectorAll('[data-reveal],[data-split]').forEach(function(x){x.classList.add('in');}); }
+    function closeAll(){
+      tabs.forEach(function(btn){ btn.setAttribute('aria-expanded','false'); btn.classList.remove('is-active'); });
+      Object.keys(panels).forEach(function(id){ if(panels[id]) panels[id].hidden=true; });
+    }
+    function open(id, scroll){
+      var btn=document.getElementById('tab-'+id); var panel=panels[id];
+      if(!btn||!panel) return;
+      var already=btn.getAttribute('aria-expanded')==='true';
+      closeAll();
+      if(already && !scroll) return;
+      btn.setAttribute('aria-expanded','true'); btn.classList.add('is-active');
+      panel.hidden=false; reveal(panel);
+      if(scroll) panel.scrollIntoView({block:'start'});
+    }
+    tabs.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var id=btn.getAttribute('data-panel');
+        var willOpen=btn.getAttribute('aria-expanded')!=='true';
+        open(id, false);
+        if(history.replaceState) history.replaceState(null,'', willOpen ? '#'+id : location.pathname+location.search);
+      });
+    });
+    function fromHash(){
+      var h=decodeURIComponent((location.hash||'').replace(/^#/,''));
+      if(h && panels[h]) open(h, true);
+    }
+    window.addEventListener('hashchange', fromHash);
+    fromHash();
+  })();
+  </script>
   {%- endif %}
 
 {%- when "longshot" -%}

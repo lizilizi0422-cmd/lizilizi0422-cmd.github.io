@@ -27,11 +27,18 @@ blocks:
   image_alt: ''
   caption: ''
   hide_image: true
+- type: panel_tabs
+  panels:
+  - id: capstone
+    num: '01'
+    title: Capstone
+    desc: Reviewing HGSE accessibility training and resources, then piloting a Canvas training module so teaching teams know where to start.
+  - id: deliver-module
+    num: '02'
+    title: Deliver Module
+    desc: A Canvas-based digital accessibility training experience for Teaching Fellows, course staff, and others who create or support course materials.
 - type: panel_open
   id: capstone
-  num: '01'
-  title: Capstone
-  desc: Reviewing HGSE accessibility training and resources, then piloting a Canvas training module so teaching teams know where to start.
 - type: text
   id: project-charter
   kicker: Revised Nov 2026
@@ -179,9 +186,6 @@ blocks:
 - type: panel_close
 - type: panel_open
   id: deliver-module
-  num: '02'
-  title: Deliver Module
-  desc: A Canvas-based digital accessibility training experience for Teaching Fellows, course staff, and others who create or support course materials.
 - type: text
   id: deliver-product
   title: Final Capstone Product
