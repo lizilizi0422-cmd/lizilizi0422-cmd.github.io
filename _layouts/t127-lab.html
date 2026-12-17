@@ -1,0 +1,47 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/t127/portfolio.css' | relative_url }}">
+{% assign project = page.project | relative_url %}
+<article class="t127 lab">
+  <div class="lab-cover">
+    <section class="wrap" id="project">
+      <div>
+        <div class="kicker">T127 &nbsp; / &nbsp; Teaching &amp; Learning Lab Practicum</div>
+        <h1 class="display"><a href="{{ project }}">Digital <span class="lab-em">Accessibility{% include art/underline.svg %}</span></a></h1>
+        <p>How can Teaching Fellows tell if students can actually use a course page? We built a Canvas training module at Harvard Graduate School of Education to help them spot barriers and fix them before class.</p>
+        <a class="btn cta" href="{{ project }}">Read the UX case study <span aria-hidden="true">→</span></a>
+        <a class="lab-jump" href="#reflections">Reflections ↓</a>
+      </div>
+      <a class="lab-preview" href="{{ project }}" aria-label="Explore the Digital Accessibility case study">
+        <span class="lab-marks">{% include art/scatter-a.svg %}</span>
+        <span class="crop" style="--w:440;--h:623;--x:6;--y:70;--iw:900"><img src="/images/lab-practicum/da-deliver/public-01-module-intro.png" alt="Checklist from the course accessibility guide"></span>
+        <img class="lab-chart" src="/assets/t127/chart-revised.png" alt="A revised quiz chart with patterns and an accessible data table">
+      </a>
+    </section>
+  </div>
+  <nav class="wrap lab-links" aria-label="Jump to a section of the case study">
+    <a href="{{ project }}#capstone">Capstone product</a>
+    <a href="{{ project }}#deliver-module">My Canvas guide</a>
+    <a href="{{ project }}#analysis">Individual analysis</a>
+    <a href="{{ project }}#project-record">Project records</a>
+  </nav>
+  <section class="wrap lab-notes" id="reflections">
+    <div>
+      <div class="kicker">T127 Lab &nbsp; / &nbsp; Fall 2026</div>
+      <h2 class="h1">Reflections</h2>
+      <p>Five stages of my work as a learning designer, from how children build knowledge to how I check whether a student can use a reading.</p>
+    </div>
+    {% assign entries = site.reflections | where: "t127", true | sort: "order" %}
+    <ol>
+      {% for entry in entries %}
+      <li><a href="{{ entry.url | relative_url }}">
+        <span class="small">0{{ entry.order }}</span>
+        <div><h3>{{ entry.phase }}{% if entry.working_draft %} <small>Working draft</small>{% endif %}</h3>
+        <p>{{ entry.description | escape }}</p></div>
+        <span class="journal-arrow">{% include art/arrow.svg %}</span>
+      </a></li>
+      {% endfor %}
+    </ol>
+  </section>
+</article>

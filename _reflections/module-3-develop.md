@@ -2,7 +2,11 @@
 title: "Reflection 3: Develop"
 type: Reflection
 course: Teaching and Learning Lab Practicum
-term: "Term "
+term: Fall 2026
+layout: t127-reflection
+t127: true
+phase: Develop
+description: What I learned about attention, online presence and the role of AI in learning design.
 order: 3
 key_idea: |-
   Media development

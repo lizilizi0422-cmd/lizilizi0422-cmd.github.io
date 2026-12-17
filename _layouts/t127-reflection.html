@@ -1,0 +1,26 @@
+---
+layout: reflection
+---
+<style>
+.reflection .crumb{display:block;margin-bottom:1rem}
+.reflection .display{font-size:clamp(34px,7vw,60px)}
+.reflection .phero-lede{white-space:pre-line}
+.reflection .refl-body h2{scroll-margin-top:100px}
+.reflection .refl-body{overflow-wrap:anywhere}
+.reflection .refl-body img{max-width:100%;height:auto}
+.reflection .refl-body>h2{margin:1.8em 0 .6em;line-height:1.2}
+.reflection .refl-body blockquote{border-left:3px solid var(--cy);padding-left:1.3em;margin:0 0 2em}
+.reflection .row .main{min-width:0}
+.reflection .r-sec{scroll-margin-top:100px}
+{% unless page.order == 2 %}
+.reflection .refl-body{max-width:900px}
+.reflection .refl-body>p{margin-left:0}
+{% endunless %}
+@media(max-width:850px){
+  .reflection .refl-body>p,.reflection .r-toc,.reflection .r-refs{margin-left:0}
+  .reflection .row{grid-template-columns:minmax(0,1fr);gap:10px}
+  .reflection .r-toc a{display:block}
+  .reflection .r-sec h2{font-size:27px}
+}
+</style>
+{{ content }}

@@ -1,7 +1,12 @@
 ---
 title: "Reflection 2: Design"
 type: Reflection
-term: "Term "
+course: Teaching and Learning Lab Practicum
+term: Fall 2026
+layout: t127-reflection
+t127: true
+phase: Design
+description: How course goals, learner perspectives, equity and authentic assessment shape a design.
 order: 2
 key_idea: |-
   Course design models  
@@ -15,12 +20,16 @@ theories:
   - Universal Design for Learning
   - Cognitive Apprenticeship
 published: true
+related_project: /projects/lab-practicum/digital-accessibility/#analysis
 ---
 Module 2 reflection on educational design, learners, equity, and assessment.
 
 I tended to associate design with visual elements and art. I now understand design more broadly as a purposeful practice of solving problems. In the education field, it means deciding what matters, anticipating how learners with different experiences will encounter the learning environment, identifying barriers, creating opportunities for participation, and using evidence to revise what has been designed.
 
-[1.1 Course Design1.2 Learner-Centred Design1.3 Equity & Accessibility1.4 Authentic Assessment](#assessment)
+- [1.1 Course Design](#course-design-as-a-system-for-learning)
+- [1.2 Learner-Centred Design](#learner-centred-design-as-understanding-before-designing)
+- [1.3 Equity & Accessibility](#equity-and-accessibility-as-conditions-for-participation)
+- [1.4 Authentic Assessment](#authentic-assessment-as-evidence-of-meaningful-learning)
 
 1.1
 
@@ -120,6 +129,3 @@ Selected references
 - IDEO.org. (2015). *The field guide to human-centered design* (1st ed.). Design Kit. [https://www.designkit.org/resources/1](https://www.designkit.org/resources/1)
 - Reiser, B. J., & Tabak, I. (2014). Scaffolding. In R. K. Sawyer (Ed.), *The Cambridge handbook of the learning sciences* (2nd ed., pp. 44–62). Cambridge University Press. [https://doi.org/10.1017/CBO9781139519526.005](https://doi.org/10.1017/CBO9781139519526.005)
 - Wiggins, G., & McTighe, J. (2005). *Understanding by design* (Expanded 2nd ed.). ASCD.
-
-  
-
