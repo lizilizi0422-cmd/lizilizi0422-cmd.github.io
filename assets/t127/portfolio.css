@@ -64,6 +64,17 @@ dialog{border:0;border-radius:12px;padding:0;width:min(94vw,940px);max-height:92
 .more>p{margin-bottom:22px}.more details[open]{padding-bottom:32px}.more details:last-child,.help details:last-child{border-bottom:1px solid var(--rule)}.more details .halves{padding:18px 0}.sheet{padding:24px;background:var(--paper);border-radius:10px;font-size:16px}.sheet ul,.typed{margin:12px 0 0;padding-left:1.4em}.typed{padding-left:0}.sheet>p,.sheet+p{margin-top:12px}.sheet fieldset,.sheet legend{padding:0;margin:0;border:0;min-width:0}.sheet legend{font-weight:550;margin-bottom:16px;color:var(--ink)}.sheet label{display:flex;gap:10px;align-items:baseline;padding:8px 0;cursor:pointer}.sheet input{accent-color:var(--ink);width:17px;height:17px;flex-shrink:0;position:relative;top:2px}.sheet label:focus-within{outline:3px solid #136cbb;outline-offset:2px}.sheet .cta{margin-top:12px}.help summary{font-size:16px;padding:15px 0}.help p.small{margin-bottom:18px}.help details p{font-size:16px}.more .paper{max-width:416px;margin:auto}
 
 /* T127 course index and archived project records */
+#analysis .analysis-intro{font:italic clamp(21px,2.1vw,26px)/1.4 var(--serif);margin-top:22px}
+#analysis h3{border-top:1px solid var(--rule);margin-top:38px;padding-top:28px}
+#analysis h4{margin:24px 0 8px}
+#analysis h4+p,#analysis h3+p{margin-top:10px}
+#analysis .analysis-goals{margin:12px 0 0}
+#analysis li+li{margin-top:8px}
+#analysis li::marker{color:var(--cc)}
+#analysis-readings{font-size:16px;overflow-wrap:anywhere;border-bottom:1px solid var(--rule)}
+#analysis-readings summary{font-size:18px}
+#analysis .case-note{margin-top:20px}
+@media(max-width:520px){.case-links{max-width:270px;margin-inline:auto;column-gap:20px}}
 .t127 #gallery-walk{padding-bottom:0}
 .walk-photos{margin-top:32px;gap:clamp(16px,2vw,28px)}
 .walk-photos img,#enlarged>img{height:auto}
