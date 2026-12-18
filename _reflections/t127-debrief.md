@@ -1,44 +1,55 @@
 ---
-title: "Reflection 5: Debrief"
+title: Designing for Humans
 course: Teaching and Learning Lab Practicum
-type: Final reflective post · Working draft
-working_draft: true
+type: Reflection 5 · Debrief · Final reflective post
 term: Fall 2026
 layout: t127-reflection
 t127: true
 phase: Debrief
-description: Final reflective post on designing for busy Teaching Fellows and the students who use their materials.
+description: Designing for Humans — From Industrial Design to Learning Design
 order: 5
-key_idea: What counts as evidence that a course is ready?
+key_idea: From Industrial Design to Learning Design
 related_project: /projects/lab-practicum/digital-accessibility/#reflection
 ---
 
-## Who did I have in mind?
+## Where I started
 
-In [my Design reflection](/reflections/module-2-design/), I wrote that I used to associate design with visual elements and art. By the end of T127, I found myself asking a question about time. Would a Teaching Fellow (TF) who was getting a class ready choose to open our guide, or would it feel like another assignment?
+Coming from an industrial design background, I was already familiar with interviewing users, identifying pain points, and developing solutions through design thinking.
 
-One of the course’s enduring understandings helped me put that change into words. “If you do not design for someone, then you are designing for no one.” (*T127 syllabus*, Fall 2026 draft, p. 2)
+In industrial design, I often focused on how a product could help someone solve a problem. Throughout T127, I began to ask a different question. How could I design an experience that helps someone learn to solve that problem independently?
 
-Our [early brief](/projects/lab-practicum/digital-accessibility/#project-charter) described several kinds of course staff. In our interviews, some TFs were still working out what accessibility meant. Others recognized a problem and needed help fixing it. I wanted the first group to have a way in and the second to find an answer quickly.
+## Questioning my assumptions
 
-## The reading that opened
+*“If you do not design for someone, then you are designing for no one.”*
 
-One detail from my interview stayed with me. A student could open a reading in Canvas, but when they tried to highlight a passage, there was no text to select. The PDF was a scan. I could imagine myself checking the link, seeing the document load and moving on to the next item.
+Before interviewing Teaching Fellows for our [Digital Accessibility project](/projects/lab-practicum/digital-accessibility/), I assumed they would have some familiarity with Canvas through previous experience or training. I was surprised to discover that some TFs were unfamiliar with the concept of digital accessibility itself.
 
-At the beginning of the project, I thought a lot about where to place the accessibility checker. That interview changed the question I was asking. What was the student going to do with the reading once it opened?
+[One TF](/projects/lab-practicum/digital-accessibility/#research) described how his experience using Canvas as a student had left him unprepared to create course materials as an instructor.
 
-## How my idea of evidence changed
+This experience reminded me how easily designers can project their own knowledge onto users. Even with my previous experience in user research, I learned to pay closer attention to the answers I didn't expect.
 
-In [Design](/reflections/module-2-design/#authentic-assessment-as-evidence-of-meaningful-learning), I wrote about authentic assessment and the evidence a learner can produce. Looking back at the [two early concepts](/projects/lab-practicum/digital-accessibility/#iteration), I can see a gap between that idea and my first instinct as a designer. Finding the button would show me that a TF could navigate the page. I still needed to know whether they could recognize a barrier that mattered to a student.
+## Making design decisions
 
-Our team introduced barriers through student tasks. In my part of the training I paired automated checks with [manual review](/projects/lab-practicum/digital-accessibility/#tools). For the scanned reading, I would ask a TF to try selecting a sentence and explain what they would do if they couldn’t. Finding an accessible copy or knowing who could help would be meaningful evidence of learning.
+*“Learning design is all about making choices.”*
 
-## What I chose to leave off the first screen
+One of the most challenging parts of this project was identifying the underlying problems behind different interview responses. Through discussions with my teammate and mentor, we explored [several prototypes](/projects/lab-practicum/digital-accessibility/#iteration) and gradually clarified our design direction.
 
-“Learning design is all about making choices.” (*T127 syllabus*, Fall 2026 draft, p. 2) I felt that tension when I gathered the resources. I wanted TFs to have everything in one place, but I didn’t want them to have to read everything. I kept [six checks](/projects/lab-practicum/digital-accessibility/#checklist) in view and put the detailed instructions for each tool behind a separate heading. That choice made me think about what I was asking a learner to spend time on.
+When developing [*How to Make Your Course Accessible*](/projects/lab-practicum/digital-accessibility/#deliver-module), I wanted to avoid making accessibility training feel like another assignment for busy TFs. I organized scattered resources into a practical checklist, a structured workflow, and illustrated instructions that TFs could consult whenever they needed help.
 
-## A question I’ll take into my next project
+I wanted them to choose to use the guide because it could save them time and make their work easier.
 
-Before I add an item to a checklist, I want to finish this sentence in a way I can observe. “After this change, a student will be able to …” For that reading, my answer is simple. A student can highlight a passage and bring it to the discussion.
+## What comes next
 
-We have a prototype. We haven’t yet seen how independently TFs can use it during course preparation. I’d like to watch a TF prepare a reading without coaching. If they pass over the guide, I’d ask where they expected to find help. If they open it, I’d watch for the first place they have to stop and search. That’s the part I’d revise next.
+Although we iterated on our prototypes through internal feedback, we have yet to test the completed training with TFs.
+
+Moving forward, I would like to understand whether the training genuinely helps them, whether they are willing to invest time in it voluntarily, and whether it changes how they think about accessibility when preparing future course materials.
+
+## What I will carry forward
+
+*“Designers are human, designing for humans.”*
+
+Whether I am designing a physical product, a digital interface, or a learning experience, my fundamental motivation remains the same.
+
+**How can I use design to genuinely help people?**
+
+T127 has expanded my understanding of that question to include how people learn, develop confidence, and become more independent in solving problems themselves.
